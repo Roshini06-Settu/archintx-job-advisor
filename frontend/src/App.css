@@ -1,0 +1,184 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.app {
+  width: 100%;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar h2 {
+  color: #2563eb;
+  font-size: 26px;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: bold;
+}
+
+.navbar button,
+.job-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 7px;
+}
+
+
+.jobs-section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.jobs-section h2,
+.about-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.jobs-section > p {
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.jobs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+.job-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.job-card h3 {
+  color: #1d4ed8;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.job-card p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.job-card h4 {
+  margin-bottom: 12px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.skills span {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 7px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.about-section {
+  padding: 60px 8%;
+  text-align: center;
+  background: #eff6ff;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+  color: #475569;
+}
+
+footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero {
+    padding: 70px 15px;
+  }
+}

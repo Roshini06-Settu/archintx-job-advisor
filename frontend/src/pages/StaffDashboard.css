@@ -1,0 +1,200 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+/* Header */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-header h1 {
+  color: #1e40af;
+  font-size: 25px;
+}
+
+.dashboard-header button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Main Content */
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 45px 8%;
+}
+
+.dashboard-content h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+.dashboard-content > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* Add Job Form */
+
+.job-form {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 30px;
+  margin: 25px 0 45px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.job-form input {
+  display: block;
+  width: 100%;
+  height: 48px;
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.job-form input:focus {
+  border-color: #2563eb;
+}
+
+.job-form button {
+  display: block;
+  width: 100%;
+  height: 48px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.job-form button:hover {
+  background: #1d4ed8;
+}
+
+/* Jobs and Applications */
+
+.applications-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin: 25px 0 45px;
+}
+
+.application-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  overflow-wrap: anywhere;
+}
+
+.application-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.application-card p {
+  color: #475569;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.application-card h2 {
+  color: #15803d;
+  margin: 18px 0;
+  font-size: 24px;
+}
+
+.application-card h4 {
+  margin-top: 18px;
+  color: #334155;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 21px;
+  }
+
+  .dashboard-content {
+    padding: 30px 18px;
+  }
+
+  .job-form {
+    padding: 20px;
+  }
+
+  .applications-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Job Action Buttons */
+
+.application-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.application-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Cancel Edit Button */
+
+.job-form button[type="button"] {
+  background: #64748b;
+}
+
+.job-form button[type="button"]:hover {
+  background: #475569;
+}
+
+
