@@ -18,7 +18,7 @@ function Home() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch("http://localhost:5000/jobs")
+    fetch("https://archintx-job-advisor.onrender.com/jobs")
       .then((response) => response.json())
       .then((data) => {
         setJobs(data);

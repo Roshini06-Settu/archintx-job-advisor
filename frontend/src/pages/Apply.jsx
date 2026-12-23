@@ -16,7 +16,7 @@ function Apply() {
   const [result, setResult] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:5000/jobs")
+    fetch("https://archintx-job-advisor.onrender.com/jobs")
       .then((res) => res.json())
       .then((data) => setJobs(data))
       .catch((error) => console.error(error));
@@ -28,7 +28,7 @@ function Apply() {
     setResult(null);
 
     try {
-      const response = await fetch("http://localhost:5000/applications", {
+      const response = await fetch("https://archintx-job-advisor.onrender.com/applications", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, resumeText, jobId }),

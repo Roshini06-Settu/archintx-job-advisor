@@ -18,12 +18,12 @@ function StaffDashboard() {
   const loadData = async () => {
     try {
       const [appResponse, jobResponse] = await Promise.all([
-        fetch("http://localhost:5000/admin/applications", {
+        fetch("https://archintx-job-advisor.onrender.com/admin/applications", {
           headers: {
             Authorization: `Bearer ${token}`
           }
         }),
-        fetch("http://localhost:5000/admin/jobs/all", {
+        fetch("https://archintx-job-advisor.onrender.com/admin/jobs/all", {
           headers: {
             Authorization: `Bearer ${token}`
           }
@@ -64,8 +64,8 @@ function StaffDashboard() {
     try {
       const response = await fetch(
         editId
-          ? `http://localhost:5000/jobs/${editId}`
-          : "http://localhost:5000/jobs",
+          ? `https://archintx-job-advisor.onrender.com/jobs/${editId}`
+          : "https://archintx-job-advisor.onrender.com/jobs",
         {
           method: editId ? "PUT" : "POST",
           headers: {
@@ -113,7 +113,7 @@ function StaffDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/jobs/${jobId}/close`,
+        `https://archintx-job-advisor.onrender.com/jobs/${jobId}/close`,
         {
           method: "PATCH",
           headers: {
